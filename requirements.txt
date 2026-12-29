@@ -3,7 +3,7 @@ scipy
 matplotlib
 pandas==1.2.0
 jax==0.20
-uproot==3.12.0
+uproot==5.7.5
 rootpy==1.0.1
 uncertainties
 jinja2
